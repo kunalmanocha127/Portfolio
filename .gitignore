@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 public/projects/morphominds/
+public/projects/parkprabandh/
 
 # Editor directories and files
 .vscode/*

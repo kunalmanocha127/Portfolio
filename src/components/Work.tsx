@@ -14,7 +14,7 @@ const workItems = [
       "A responsive parking platform for real-time monitoring and slot visualization. OpenCV and IoT support vehicle entry and slot detection; autonomous workflows handle dynamic allocation, FASTag payments, and 3D occupancy and traffic analytics to minimize human intervention and protect revenue.",
     focus: "ReactJS, TypeScript, OpenCV, IoT, FASTag",
     image: undefined,
-    link: "https://parkprabandh.netlify.app/login",
+    link: "/projects/parkprabandh/",
     preview: "Park Prabandh",
   },
   {

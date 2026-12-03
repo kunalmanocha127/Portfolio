@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "npm run build:morphominds && tsc -b && vite build",
+    "build": "npm run build:morphominds && npm run build:parkprabandh && tsc -b && vite build",
     "build:morphominds": "npm --prefix projects/morphominds ci && npm --prefix projects/morphominds run build",
+    "build:parkprabandh": "npm --prefix projects/parkprabandh/frontend ci && npm --prefix projects/parkprabandh/frontend run build",
     "lint": "eslint .",
     "preview": "vite preview"
   },

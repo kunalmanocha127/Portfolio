@@ -45,6 +45,13 @@ builds MorphoMinds before the portfolio, so it is served at
 `/projects/morphominds/`. The Vercel rewrite also supports direct visits to its
 client-side routes.
 
+Park Prabandh source from [ParkPrabandh](https://github.com/DevAbhay07/ParkPrabandh)
+is kept in `projects/parkprabandh`; its frontend build is generated under
+`public/projects/parkprabandh` and served at `/projects/parkprabandh/`.
+`npm run build` builds both project frontends before the portfolio. Park
+Prabandh's Flask backend remains a separate service configured through its
+frontend environment variables.
+
 ---
 
 ## 🎨 Assets Usage

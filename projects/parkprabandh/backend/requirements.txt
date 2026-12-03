@@ -1,0 +1,10 @@
+flask
+flask-cors
+flask-socketio
+opencv-python-headless
+ultralytics==8.4.14
+gunicorn
+cvzone
+python-dotenv
+eventlet==0.37.0
+
