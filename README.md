@@ -36,6 +36,17 @@ React • TypeScript • GSAP • Three.js • WebGL • HTML • CSS • JavaSc
 
 ---
 
+## Project Sub-applications
+
+MorphoMinds source from [DevOlympus-prototype](https://github.com/radhika-khatter/DevOlympus-prototype)
+is kept in `projects/morphominds` as part of this repository, and its production
+build is generated under `public/projects/morphominds`. Running `npm run build`
+builds MorphoMinds before the portfolio, so it is served at
+`/projects/morphominds/`. The Vercel rewrite also supports direct visits to its
+client-side routes.
+
+---
+
 ## 🎨 Assets Usage
 
 Some 3D assets included in this repository are free to use for learning purposes.

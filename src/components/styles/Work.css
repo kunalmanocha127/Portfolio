@@ -89,6 +89,22 @@
   margin-bottom: 16px;
   line-height: 1.5;
 }
+.work-open {
+  display: inline-flex;
+  margin-top: 20px;
+  padding: 9px 18px;
+  border: 1px solid var(--accentColor);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.work-open:hover {
+  background-color: var(--accentColor);
+  color: #111;
+}
 .work-image {
   display: flex;
   width: 100%;

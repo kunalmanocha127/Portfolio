@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    { "source": "/projects/morphominds", "destination": "/projects/morphominds/index.html" },
+    { "source": "/projects/morphominds/(.*)", "destination": "/projects/morphominds/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

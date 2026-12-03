@@ -8,16 +8,6 @@ gsap.registerPlugin(useGSAP);
 
 const workItems = [
   {
-    title: "MorphoMinds",
-    category: "AI-powered learning platform",
-    description:
-      "A hyper-personalized platform that helps dyslexic children learn reading and writing independently, without a teacher. Interactive letter and word-learning modules use gesture and voice interaction, with accessibility and child-friendly UX at the center.",
-    focus: "AI, gesture and voice interaction, accessible learning",
-    image: undefined,
-    link: "https://morpho-minds-prototype.vercel.app/",
-    preview: "MorphoMinds",
-  },
-  {
     title: "Park Prabandh",
     category: "Agentic-AI smart parking",
     description:
@@ -26,6 +16,16 @@ const workItems = [
     image: undefined,
     link: "https://parkprabandh.netlify.app/login",
     preview: "Park Prabandh",
+  },
+  {
+    title: "MorphoMinds",
+    category: "AI-powered learning platform",
+    description:
+      "A hyper-personalized platform that helps dyslexic children learn reading and writing independently, without a teacher. Interactive letter and word-learning modules use gesture and voice interaction, with accessibility and child-friendly UX at the center.",
+    focus: "AI, gesture and voice interaction, accessible learning",
+    image: undefined,
+    link: "/projects/morphominds/",
+    preview: "MorphoMinds",
   },
   {
     title: "B2B E-commerce Application",
@@ -100,6 +100,16 @@ const Work = () => {
                 <p className="work-description">{item.description}</p>
                 <h4>Focus</h4>
                 <p>{item.focus}</p>
+                {item.link && (
+                  <a
+                    className="work-open"
+                    href={item.link}
+                    target={item.link.startsWith("/") ? undefined : "_blank"}
+                    rel={item.link.startsWith("/") ? undefined : "noreferrer"}
+                  >
+                    Open
+                  </a>
+                )}
               </div>
               <WorkImage
                 image={item.image}
